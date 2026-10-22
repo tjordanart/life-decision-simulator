@@ -1,41 +1,68 @@
 # What If? — Life Decision Simulator
 
-An interactive financial simulator that lets users explore how hourly pay, work hours, taxes, and monthly expenses affect their finances. Adjust the variables to see live calculations, compare scenarios, and visualize potential financial outcomes.
+**Personal Project · AI Skills Studio on Handshake**
 
-## About This Project
+An interactive financial simulator for exploring how income, working hours, taxes, and monthly expenses affect financial outcomes.
 
-What If? was created as part of the **AI Skills Studio on Handshake**. The application was built with **Google Gemini Canvas**, using AI-assisted development to turn a concept into a working interactive data visualization tool.
+**Live Demo:** [Try What If?](https://share.gemini.google/DW1rALshTDOS)
 
-The project explores how interactive controls, dynamic charts, and real-time calculations can make financial trade-offs easier to understand.
+## Overview
 
-**Live Demo:** https://share.gemini.google/DW1rALshTDOS
+What If? is an interactive financial simulator that helps users explore the relationship between income, expenses, working hours, and available money.
+
+Users can adjust financial variables, compare scenarios, and visualize how different work and lifestyle choices may affect their finances. The project combines interactive controls, real-time calculations, and data visualization to make financial trade-offs easier to explore.
+
+Created as part of the AI Skills Studio on Handshake, the application was developed using Google Gemini Canvas and AI-assisted development.
 
 ## Features
 
-- **Interactive Controls:** Adjust hourly pay, weekly working hours, monthly expenses, and other available variables.
-- **Real-Time Calculations:** See financial metrics update as inputs change.
-- **Dynamic Charts:** Visualize monthly cash flow, time allocation, and projected financial outcomes.
-- **Scenario Comparison:** Save a baseline and compare changes against different scenarios.
-- **Preset Scenarios:** Explore predefined work and lifestyle situations.
-- **Financial Insights:** Examine break-even points and the relationship between income, expenses, and available time.
-- **Responsive Interface:** Explore the dashboard across different screen sizes.
+- Interactive financial controls
+- Adjustable hourly pay and weekly working hours
+- Monthly expense adjustments
+- Real-time financial calculations
+- Dynamic charts and data visualizations
+- Baseline scenario saving and comparison
+- Preset work and lifestyle scenarios
+- Break-even analysis and financial insights
+- Visual comparisons of income, expenses, and available time
+- Responsive interface for different screen sizes
 
-## Technologies Used
+## How It Works
 
-- HTML
-- CSS
-- JavaScript
-- Chart.js
-- Google Gemini Canvas (AI-assisted development)
+The application uses interactive inputs to calculate financial outcomes as users change their assumptions.
+
+Updated values are reflected in the dashboard and charts, allowing users to explore different scenarios without manually recalculating every variable.
+
+Scenario comparison helps users examine how changes to income, working hours, and expenses affect their projected financial position.
+
+## Technology
+
+- **HTML** — Application structure
+- **CSS** — Styling and responsive layout
+- **JavaScript** — Interactive controls and financial calculations
+- **Chart.js** — Data visualization
+- **Google Gemini Canvas** — AI-assisted application development
+- **Handshake AI Skills Studio** — Project context
 
 ## How to Run Locally
 
-1. Download or clone this repository.
+1. Clone or download the repository.
 2. Open `index.html` in a web browser.
-3. Adjust the interactive controls to explore different scenarios.
+3. Adjust the available controls to explore different financial scenarios.
 
-Some charts or features may require an internet connection if the application loads external libraries from a CDN.
+An internet connection may be required if the application loads external libraries from a CDN.
 
 ## Project Goals
 
-This project combines interactive design, data visualization, and AI-assisted development to create a practical tool for exploring everyday financial decisions. It also represents an opportunity to apply my creative background to building functional, user-focused software.
+What If? explores how interactive software and data visualization can help people understand everyday financial decisions.
+
+The project also demonstrates my experience using AI-assisted development tools to turn an idea into a working application, combining my background in creative design with my growing software development skills.
+
+## Author
+
+**Tyler Jordan**
+
+Computer Engineering Student & Creative Technologist
+
+- [GitHub](https://github.com/tjordanart)
+- [Portfolio](https://www.tjordanart.com)
