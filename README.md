@@ -8,7 +8,7 @@ An interactive financial simulator for exploring how income, working hours, taxe
 
 **Original Gemini Version:** [View on Gemini](https://share.gemini.google/DW1rALshTDOS)
 
-**Portfolio:** [View Project on tjordanart.com](https://www.tjordanart.com/life-sim)
+**Portfolio:** [View Project on tjordanart.com](https://www.tjordanart.com/what-if)
 
 ## Overview
 
