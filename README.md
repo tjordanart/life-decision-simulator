@@ -4,7 +4,11 @@
 
 An interactive financial simulator for exploring how income, working hours, taxes, and monthly expenses affect financial outcomes.
 
-**Live Demo:** [Try What If?](https://share.gemini.google/DW1rALshTDOS)
+**Live Demo:** [Try What If?](https://tjordanart.github.io/life-decision-simulator/)
+
+**Original Gemini Version:** [View on Gemini](https://share.gemini.google/DW1rALshTDOS)
+
+**Portfolio:** [View Project on tjordanart.com](https://www.tjordanart.com/life-sim)
 
 ## Overview
 
